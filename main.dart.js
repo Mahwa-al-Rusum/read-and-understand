@@ -33673,7 +33673,7 @@ o=q<s.gv(l)?s.h(l,q):0
 if(p!==o)return p>o}return!1},
 b2D(){var s=0,r=A.w(t.d),q
 var $async$b2D=A.r(function(a,b){if(a===1)return A.t(b,r)
-for(;;)switch(s){case 0:q="1.5.3"
+for(;;)switch(s){case 0:q="1.5.4"
 s=1
 break
 case 1:return A.u(q,r)}})
