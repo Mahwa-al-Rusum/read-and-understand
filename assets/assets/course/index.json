@@ -898,5 +898,545 @@
 "title_ar": "يَوْمٌ مِنَ الْقِرَاءَةِ",
 "q_en": "Can I read any text, of any kind, and understand it?",
 "items": 217
+},
+{
+"no": 101,
+"stage": 10,
+"part": "F",
+"title_en": "A ḥadīth that tells a story",
+"title_ar": "الْحَدِيثُ الَّذِي يَحْكِي قِصَّةً",
+"q_en": "When the Prophet ﷺ tells a story, there are no quotation marks. How do you know who is speaking?",
+"items": 0
+},
+{
+"no": 102,
+"stage": 10,
+"part": "F",
+"title_en": "The lives of the righteous",
+"title_ar": "وَمِنْهُمْ: رَجُلٌ مِنَ الصَّالِحِينَ",
+"q_en": "A book of the lives of the righteous says “I heard … say” again and again. Who is “I” each time?",
+"items": 0
+},
+{
+"no": 103,
+"stage": 10,
+"part": "F",
+"title_en": "The life of a scholar",
+"title_ar": "حَيَاةُ عَالِمٍ: النَّوَوِيُّ",
+"q_en": "A life story says “when” in many ways besides a date. How do you know how old al-Nawawī was, and what came first?",
+"items": 11
+},
+{
+"no": 104,
+"stage": 10,
+"part": "F",
+"title_en": "The fisherman",
+"title_ar": "الصَّيَّادُ: قِصَّةٌ وَكَلَامٌ",
+"q_en": "Two men talk about happiness, and nobody uses quotation marks. How do you know which man is speaking, and who wins the argument?",
+"items": 10
+},
+{
+"no": 105,
+"stage": 10,
+"part": "F",
+"title_en": "Two children in the street",
+"title_ar": "طِفْلَانِ فِي الطَّرِيقِ",
+"q_en": "Nothing happens in this story: two children sleep. How does the writer make you see them, and feel for them?",
+"items": 7
+},
+{
+"no": 106,
+"stage": 10,
+"part": "F",
+"title_en": "Reading a dictionary entry",
+"title_ar": "كَيْفَ تَقْرَأُ الْمُعْجَمَ؟",
+"q_en": "Your text has a word you have never met. Where do you look for it, and how do you read what you find?",
+"items": 38
+},
+{
+"no": 107,
+"stage": 10,
+"part": "F",
+"title_en": "A fable: animals who talk",
+"title_ar": "قِصَّةٌ عَلَى لِسَانِ الْحَيَوَانِ",
+"q_en": "In a fable, birds and beasts talk and make plans. What is the story really about?",
+"items": 0
+},
+{
+"no": 108,
+"stage": 10,
+"part": "F",
+"title_en": "Sīra: the building of the mosque",
+"title_ar": "السِّيرَةُ: بِنَاءُ الْمَسْجِدِ",
+"q_en": "A sīra tells events in order. Which small words show what came first, what came next, and what followed at once?",
+"items": 8
+},
+{
+"no": 109,
+"stage": 10,
+"part": "F",
+"title_en": "Travel writing: Ibn Baṭṭūṭa",
+"title_ar": "الرِّحْلَةُ: اِبْنُ بَطُّوطَةَ",
+"q_en": "A traveller tells you where he went, and also how he felt. How do you follow both the road and the heart?",
+"items": 1
+},
+{
+"no": 110,
+"stage": 10,
+"part": "F",
+"title_en": "A ḥadīth with its commentary",
+"title_ar": "الْحَدِيثُ وَشَرْحُهُ",
+"q_en": "You read the story of the three men in Lesson 101. What does a great scholar notice in the same words?",
+"items": 2
+},
+{
+"no": 111,
+"stage": 10,
+"part": "F",
+"title_en": "How a classical book opens",
+"title_ar": "كَيْفَ يَبْدَأُ الْكِتَابُ؟",
+"q_en": "The first lines of almost every classical book follow the same order. What comes first, what comes next, and why was the book written?",
+"items": 3
+},
+{
+"no": 112,
+"stage": 10,
+"part": "F",
+"title_en": "Fiqh: matn and sharḥ on water",
+"title_ar": "كِتَابُ الطَّهَارَةِ",
+"q_en": "A fiqh book defines its words, counts its divisions and gives the rule for each. How does the commentary weave its words into the matn?",
+"items": 9
+},
+{
+"no": 113,
+"stage": 10,
+"part": "F",
+"title_en": "An essay: aim high",
+"title_ar": "لَا تَكُنْ صَغِيرًا",
+"q_en": "An essay sets out one idea and then tries to make you believe it. Where does al-Manfalūṭī state his idea, and how does he prove it?",
+"items": 6
+},
+{
+"no": 114,
+"stage": 10,
+"part": "F",
+"title_en": "Two letters from Tarim",
+"title_ar": "كِتَابَانِ مِنْ تَرِيمَ",
+"q_en": "Before e-mail and telephones, scholars kept their friendships alive by letter. What does every classical letter say first, and how does it end?",
+"items": 4
+},
+{
+"no": 115,
+"stage": 10,
+"part": "F",
+"title_en": "A father’s hopes for his son",
+"title_ar": "أَبٌ يَكْتُبُ عَنْ وَلَدِهِ",
+"q_en": "Someone asked the writer: is it better to be born poor or rich? He answered by writing about his own little son. What does he hope for him, and why?",
+"items": 10
+},
+{
+"no": 116,
+"stage": 10,
+"part": "F",
+"title_en": "A fable in verse",
+"title_ar": "قِصَّةٌ فِي الشِّعْرِ",
+"q_en": "A fable in verse says the same things as a story in prose, but the words move about for the metre and the rhyme. How do you put them back in order?",
+"items": 9
+},
+{
+"no": 117,
+"stage": 10,
+"part": "F",
+"title_en": "Tafsīr: a story of the Qur’an explained",
+"title_ar": "تَفْسِيرُ الْقُرْآنِ",
+"q_en": "A tafsīr sets the words of a verse and the words of the commentator side by side. How do you tell which is which, and whose opinion is whose?",
+"items": 8
+},
+{
+"no": 118,
+"stage": 10,
+"part": "F",
+"title_en": "Skill 3: reading a very long sentence",
+"title_ar": "الْجُمْلَةُ الطَّوِيلَةُ",
+"q_en": "After a short definition, Ibn Khaldūn wrote the rest of this passage as ONE sentence of about 125 words. How do you keep your place from its first word to its last?",
+"items": 7
+},
+{
+"no": 119,
+"stage": 10,
+"part": "F",
+"title_en": "A modern essay: mercy",
+"title_ar": "كَلَامٌ عَنِ الرَّحْمَةِ",
+"q_en": "An essay does not tell a story: it talks to you, paints pictures and gives commands. Which tools does al-Manfalūṭī use to move your heart?",
+"items": 10
+},
+{
+"no": 120,
+"stage": 10,
+"part": "F",
+"title_en": "Review: an unseen story",
+"title_ar": "قِصَّةٌ جَدِيدَةٌ",
+"q_en": "Nineteen lessons and many kinds of text lie behind you. Can you now read a text you have never seen, alone, with nothing but its glossary?",
+"items": 10
+},
+{
+"no": 121,
+"stage": 11,
+"part": "G",
+"title_en": "The fable goes on: animals who argue",
+"title_ar": "الْحَيَوَانُ يَتَكَلَّمُ وَيَقُولُ لِمَاذَا",
+"q_en": "The rat says no to the crow, and gives his reason. Is a reason in a fable only for animals?",
+"items": 8
+},
+{
+"no": 122,
+"stage": 11,
+"part": "G",
+"title_en": "A modern memoir: “On childhood”",
+"title_ar": "فِي الطُّفُولَةِ",
+"q_en": "A friend asks a small boy “Your father is who?” in classical Arabic, and the boy is offended. Why?",
+"items": 8
+},
+{
+"no": 123,
+"stage": 11,
+"part": "G",
+"title_en": "Tafsīr with differing views: “Who said what?”",
+"title_ar": "وَاخْتَلَفُوا فِي مَعْنَى الْحَسَنَتَيْنِ",
+"q_en": "The believers ask for “good in this world and good in the next”. But what is that good? Five early scholars give five answers: can you tell whose is whose?",
+"items": 13
+},
+{
+"no": 124,
+"stage": 11,
+"part": "G",
+"title_en": "An adab anecdote: the miser and “Come!”",
+"title_ar": "قِصَّةُ الْخُرَاسَانِيِّ وَ«هَلُمَّ»",
+"q_en": "A man eating alone calls out “Come!” to a passer-by, then is angry when the man comes. How can he think that he is the one in the right?",
+"items": 14
+},
+{
+"no": 125,
+"stage": 11,
+"part": "G",
+"title_en": "A modern essay: “Quality, not quantity”",
+"title_ar": "الْكَيْفُ لَا الْكَمُّ",
+"q_en": "Ibn Sīnā asked God for a broad life, even if it was not a long one. What is a “broad” life, and why might one day be worth a hundred years?",
+"items": 8
+},
+{
+"no": 126,
+"stage": 11,
+"part": "G",
+"title_en": "A ḥadīth with its sharḥ: the layers of a commentary page",
+"title_ar": "بَابُ الدِّينِ يُسْرٌ",
+"q_en": "Al-Bukhārī wrote one short chapter heading and one ḥadīth. Ibn Ḥajar wrote a page on them. What does a commentator find to say about a single line?",
+"items": 14
+},
+{
+"no": 127,
+"stage": 11,
+"part": "G",
+"title_en": "Skill 1: reading a ḥāshiya page",
+"title_ar": "قَوْلُهُ … اه",
+"q_en": "A ḥāshiya is a book written on a commentary, which itself explains a short matn. Three or four scholars speak on one page. How do you know whose words you are reading?",
+"items": 24
+},
+{
+"no": 128,
+"stage": 11,
+"part": "G",
+"title_en": "A modern editorial: “Weakness in Arabic”",
+"title_ar": "الضَّعْفُ فِي اللُّغَةِ الْعَرَبِيَّةِ",
+"q_en": "The newspapers say that students are weak in Arabic. Why should that matter more than weakness in English or French?",
+"items": 9
+},
+{
+"no": 129,
+"stage": 11,
+"part": "G",
+"title_en": "Proverbs with their stories",
+"title_ar": "الْمَثَلُ وَقِصَّتُهُ",
+"q_en": "A man comes home with nothing and says: “I have brought you the shoes of Ḥunayn.” Where does a proverb come from, and when do you use it?",
+"items": 9
+},
+{
+"no": 130,
+"stage": 11,
+"part": "G",
+"title_en": "A tarjama: the life of al-Khalīl",
+"title_ar": "حَيَاةُ عَالِمٍ: الْخَلِيلُ بْنُ أَحْمَدَ",
+"q_en": "The man who found the metres of Arabic poetry lived in a hut of reeds. How does a book of lives tell a man’s story: his name, his work, his words?",
+"items": 13
+},
+{
+"no": 131,
+"stage": 11,
+"part": "G",
+"title_en": "Skill 2: the metre of a poem (the ṭawīl)",
+"title_ar": "فَعُولُنْ مَفَاعِيلُنْ فَعُولُنْ مَفَاعِلُنْ",
+"q_en": "Before Islam the Arabs kept their wisdom in poems that every listener could repeat. What makes a line of poetry a line: how do you hear its measure, and how did the scholars explain its words?",
+"items": 26
+},
+{
+"no": 132,
+"stage": 11,
+"part": "G",
+"title_en": "A modern biography: Helen Keller learns words",
+"title_ar": "الْمُعَلِّمَةُ وَالطِّفْلَةُ",
+"q_en": "A little girl can neither see nor hear. How can anyone teach her her first word?",
+"items": 12
+},
+{
+"no": 133,
+"stage": 11,
+"part": "G",
+"title_en": "Taṣawwuf: a ḥikma and its sharḥ (Ibn ʿAṭāʾillāh, with al-Sharnūbī)",
+"title_ar": "الْحِكْمَةُ وَشَرْحُهَا",
+"q_en": "A man does good deeds, then slips. If his hope in God’s mercy shrinks, what was he really relying on: God, or his own deeds?",
+"items": 6
+},
+{
+"no": 134,
+"stage": 11,
+"part": "G",
+"title_en": "Skill 3: reading an ijāza (a licence to transmit, 895 AH)",
+"title_ar": "سَمِعَ مِنْ لَفْظِي … فَأَذِنْتُ لَهُ",
+"q_en": "A scholar writes a few lines for a student: “he heard my book from me, and I permit him to pass it on”. Why would such a note be kept for five hundred years?",
+"items": 16
+},
+{
+"no": 135,
+"stage": 11,
+"part": "G",
+"title_en": "Uṣūl al-fiqh: a matn of definitions (al-Juwaynī, al-Waraqāt)",
+"title_ar": "الْوَاجِبُ مَا يُثَابُ عَلَى فِعْلِهِ",
+"q_en": "Two acts: one you are rewarded for doing and punished for leaving, one you are rewarded for doing but not punished for leaving. What is the difference between them, in one word?",
+"items": 3
+},
+{
+"no": 136,
+"stage": 11,
+"part": "G",
+"title_en": "A modern essay: the school as a society",
+"title_ar": "الْمُعَلِّمُ وَالطُّلَّابُ",
+"q_en": "Should teachers and students mix outside the lesson, share games and talk freely? An Egyptian educator compares two countries.",
+"items": 1
+},
+{
+"no": 137,
+"stage": 11,
+"part": "G",
+"title_en": "Kalām: a readable argument that God exists (al-Ghazālī)",
+"title_ar": "دَلِيلُ وُجُودِ اللَّهِ",
+"q_en": "You see a well-made thing: a watch, a house, a book. Could it have made itself? What does your mind say at once?",
+"items": 12
+},
+{
+"no": 138,
+"stage": 11,
+"part": "G",
+"title_en": "A modern essay: why we should write the lives of our contemporaries",
+"title_ar": "سِيرَةُ مَنْ عَاصَرْنَاهُمْ",
+"q_en": "Who should write the life of a great man: the people who knew him, or the historians who come a hundred years later?",
+"items": 1
+},
+{
+"no": 139,
+"stage": 11,
+"part": "G",
+"title_en": "The maqāma: a sermon in rhymed prose and verse (al-Ḥarīrī)",
+"title_ar": "الْمَقَامَةُ",
+"q_en": "A preacher could say “Life is short, so repent.” Instead he says it in short rhyming lines, then in a poem. Why might rhyme help a warning stay in the heart?",
+"items": 9
+},
+{
+"no": 140,
+"stage": 11,
+"part": "G",
+"title_en": "Review: an unseen modern conversation",
+"title_ar": "جِيلَانِ",
+"q_en": "Twenty lessons of older and harder texts lie behind you. Can you now read a modern page you have never seen, alone, with nothing but its glossary?",
+"items": 10
+},
+{
+"no": 141,
+"stage": 12,
+"part": "H",
+"title_en": "A modern biography: Bishr the Barefoot, Maʿrūf and Aḥmad b. Ḥanbal",
+"title_ar": "الزَّاهِدَانِ",
+"q_en": "A modern writer retells old reports about the ascetics of Baghdad. Who is speaking at each moment?",
+"items": 11
+},
+{
+"no": 142,
+"stage": 12,
+"part": "H",
+"title_en": "Ibn Khaldūn: the vanquished imitate the victor (a social law)",
+"title_ar": "الْمَغْلُوبُ وَالْغَالِبُ",
+"q_en": "Why do people so often copy the dress, the habits and even the words of a stronger people? Ibn Khaldūn gives a reason, and calls it a law.",
+"items": 1
+},
+{
+"no": 143,
+"stage": 12,
+"part": "H",
+"title_en": "An editorial essay: the ease of Islam (al-Bishrī)",
+"title_ar": "يُسْرُ الْإِسْلَامِ",
+"q_en": "How did Islam spread so far, so fast? A Cairo writer of the 1930s gives one answer, states it as his thesis and then proves it.",
+"items": 1
+},
+{
+"no": 144,
+"stage": 12,
+"part": "H",
+"title_en": "The khuṭba: ʿUmar b. ʿAbd al-ʿAzīz on the minbar",
+"title_ar": "عُمَرُ عَلَى الْمِنْبَرِ",
+"q_en": "What does a khuṭba look like from the inside? Two old books show a caliph on the minbar, and a modern historian shows how even his enemies mourned him.",
+"items": 1
+},
+{
+"no": 145,
+"stage": 12,
+"part": "H",
+"title_en": "A modern memoir: the riyal for the theatre (al-Māzinī)",
+"title_ar": "الرِّيَالُ وَالتِّيَاتْرُو",
+"q_en": "A boy wants one riyal to go to the theatre with his friends. His mother says no; the servant girl finds a way. What does the boy do?",
+"items": 12
+},
+{
+"no": 146,
+"stage": 12,
+"part": "H",
+"title_en": "Skill 1: the scientific register (Musharrafa, the sun at midnight)",
+"title_ar": "نُورُ الشَّمْسِ فِي مُنْتَصَفِ اللَّيْلِ",
+"q_en": "In June, near Paris, can you see the sun’s light at midnight? How does a scientist explain it, and what does it mean for the times of ʿishāʾ and fajr?",
+"items": 18
+},
+{
+"no": 147,
+"stage": 12,
+"part": "H",
+"title_en": "Al-Ḥaddād answers: five questions (fatwā with reasoning)",
+"title_ar": "سُؤَالٌ وَجَوَابٌ",
+"q_en": "A student writes to his shaykh with questions: may I work for the reward? how do I seek knowledge well? how do I know a prayer was answered? Here are the answers, with their reasons.",
+"items": 8
+},
+{
+"no": 148,
+"stage": 12,
+"part": "H",
+"title_en": "Skill 2: the press register (al-Risāla, three news items)",
+"title_ar": "أَخْبَارُ وِزَارَةِ الْمَعَارِفِ",
+"q_en": "How does a news item tell you who did what, when, under which conditions, and who says so?",
+"items": 16
+},
+{
+"no": 149,
+"stage": 12,
+"part": "H",
+"title_en": "Al-Ḥaddād on the road: sayings recorded in Tarīm",
+"title_ar": "كَلَامُ الشَّيْخِ فِي الطَّرِيقِ",
+"q_en": "A student walks beside his shaykh through Tarīm and writes down what he says, with the day and the place. Who is speaking in each line, and where are they?",
+"items": 11
+},
+{
+"no": 150,
+"stage": 12,
+"part": "H",
+"title_en": "Exam 1: an unseen story (the perfumer and the vizier)",
+"title_ar": "الْعَطَّارُ وَالْوَزِيرُ",
+"q_en": "Half of Level 12 lies behind you. Can you now read an unseen classical story alone, against the clock, with nothing but its glossary?",
+"items": 15
+},
+{
+"no": 151,
+"stage": 12,
+"part": "H",
+"title_en": "The first libraries of Islam (Kurd ʿAlī, Khiṭaṭ al-Shām)",
+"title_ar": "خَزَائِنُ الْكُتُبِ",
+"q_en": "A historian surveys the first libraries of Islam. Which of his statements are sure, which are his own guess, and who are his sources? Take notes: where, who, when.",
+"items": 14
+},
+{
+"no": 152,
+"stage": 12,
+"part": "H",
+"title_en": "How a sale deed is drafted (al-Minhājī al-Asyūṭī, Jawāhir al-ʿUqūd)",
+"title_ar": "كِتَابُ الْمُبَايَعَةِ",
+"q_en": "A man buys a house. What must the deed say, word by word, so that no court can ever doubt who sold what to whom, for how much, and when?",
+"items": 20
+},
+{
+"no": 153,
+"stage": 12,
+"part": "H",
+"title_en": "An academic article: the people of opinion and the people of ḥadīth (Muṣṭafā ʿAbd al-Rāziq)",
+"title_ar": "أَهْلُ الرَّأْيِ وَأَهْلُ الْحَدِيثِ",
+"q_en": "Before al-Shāfiʿī wrote the first book of uṣūl al-fiqh, the jurists followed two ways. Who held which way, where, and why? A modern scholar sets out the evidence.",
+"items": 14
+},
+{
+"no": 154,
+"stage": 12,
+"part": "H",
+"title_en": "The Burda: the warning against the self (al-Būṣīrī)",
+"title_ar": "الْبُرْدَةُ: النَّفْسُ",
+"q_en": "Before he praises the Prophet ﷺ, al-Būṣīrī turns on himself: his grey hair warned him, and his self would not listen. How does a poet speak of the self, and how do you hear the measure of his lines?",
+"items": 25
+},
+{
+"no": 155,
+"stage": 12,
+"part": "H",
+"title_en": "A travel account: the blessed sites of Mecca (Ibn Jubayr, al-Riḥla)",
+"title_ar": "مَشَاهِدُ مَكَّةَ",
+"q_en": "A pilgrim from al-Andalus walks through Mecca in the sixth century AH. Which sites does he visit, where is each one, and why is it honoured?",
+"items": 10
+},
+{
+"no": 156,
+"stage": 12,
+"part": "H",
+"title_en": "A modern short story: the Shaykh Bunān and Ibn Ṭūlūn (al-Rāfiʿī, «al-Asad»)",
+"title_ar": "الْأَسَدُ",
+"q_en": "A lost bond comes back in a sweet-seller’s paper; then a judge describes a ruler with “one hand with the angels”. What happens, and what kind of men are these?",
+"items": 2
+},
+{
+"no": 157,
+"stage": 12,
+"part": "H",
+"title_en": "Time in five texts: verse, ḥadīth, sharḥ, poem and modern essay",
+"title_ar": "الصِّحَّةُ وَالْفَرَاغُ",
+"q_en": "How do a verse, a ḥadīth, a commentary, a poem and a modern essay speak of the same thing: our time, and what we do with it?",
+"items": 3
+},
+{
+"no": 158,
+"stage": 12,
+"part": "H",
+"title_en": "A whole book: the creed of Imām al-Ḥaddād, read cover to cover",
+"title_ar": "عَقِيدَةٌ وَجِيزَةٌ",
+"q_en": "Have you ever read a whole book in Arabic, from its first word to its last? Today you will: a short creed, written in Tarīm three centuries ago.",
+"items": 3
+},
+{
+"no": 159,
+"stage": 12,
+"part": "H",
+"title_en": "Exam 2: an unseen text (Ibn al-Jawzī talks to his soul)",
+"title_ar": "لَا أَدْرِي",
+"q_en": "The last exam of the course. Can you read an unseen classical reflection alone, against the clock, and follow an author who argues with his own soul?",
+"items": 20
+},
+{
+"no": 160,
+"stage": 12,
+"part": "H",
+"title_en": "Capstone: the last maqāma (al-Ḥarīrī, the maqāma of Basra)",
+"title_ar": "الْمَقَامَةُ الْأَخِيرَةُ",
+"q_en": "Fifty maqāmas of a clever wanderer who tricks every town. How should such a book end? Read how al-Ḥarīrī ends his, and how the course ends with it.",
+"items": 14
 }
 ]
